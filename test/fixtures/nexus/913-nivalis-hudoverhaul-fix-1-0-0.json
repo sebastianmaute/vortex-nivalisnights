@@ -1,0 +1,8 @@
+{
+  "source": "Nivalis HUD Overhaul Fix 1.0.0.zip (collection bundle)",
+  "nexusModId": 0,
+  "files": [
+    "BepInEx\\plugins\\NivalisHudOverhaulFix\\NivalisHudOverhaulFix.dll",
+    "BepInEx\\plugins\\NivalisHudOverhaulFix\\README.txt"
+  ]
+}
