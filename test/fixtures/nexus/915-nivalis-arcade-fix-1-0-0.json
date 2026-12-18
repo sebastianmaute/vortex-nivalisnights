@@ -1,0 +1,8 @@
+{
+  "source": "Nivalis Arcade Fix 1.0.0.zip (collection bundle)",
+  "nexusModId": 0,
+  "files": [
+    "BepInEx\\plugins\\NivalisArcadeFix\\NivalisArcadeFix.dll",
+    "BepInEx\\plugins\\NivalisArcadeFix\\README.txt"
+  ]
+}
