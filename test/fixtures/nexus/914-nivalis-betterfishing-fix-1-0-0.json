@@ -1,0 +1,8 @@
+{
+  "source": "Nivalis Better Fishing Fix 1.0.0.zip (collection bundle)",
+  "nexusModId": 0,
+  "files": [
+    "BepInEx\\plugins\\NivalisBetterFishingFix\\NivalisBetterFishingFix.dll",
+    "BepInEx\\plugins\\NivalisBetterFishingFix\\README.txt"
+  ]
+}
